@@ -1,0 +1,221 @@
+/* =========================================================
+   ESTILOS GENERALES DE LA APLICACIÓN
+   Este archivo controla la apariencia visual del sistema.
+   Aquí NO se modifica la conexión con MariaDB ni la lógica PHP.
+   ========================================================= */
+
+
+/* PERSONALIZACIÓN:
+   Estas variables guardan los colores principales del proyecto.
+   El estudiante puede cambiarlos para darle identidad a su app.
+*/
+:root {
+    --principal: #244c78; /* Color principal: encabezado, enlaces, etc. */
+    --acento: #167d68;    /* Color usado para botones y detalles */
+    --fondo: #f1f5f8;     /* Color de fondo de la página */
+    --texto: #203040;      /* Color principal de los textos */
+}
+
+
+/* Hace que el tamaño de los elementos incluya bordes y espacios internos.
+   Esto facilita controlar mejor el tamaño de cajas, formularios y tarjetas.
+*/
+* {
+    box-sizing: border-box;
+}
+
+
+/* Estilos generales de toda la página */
+body {
+    margin: 0;                         /* Elimina el margen predeterminado */
+    font-family: Arial, sans-serif;   /* Tipo de letra */
+    color: var(--texto);              /* Usa el color de texto definido arriba */
+    background: var(--fondo);         /* Usa el color de fondo definido arriba */
+}
+
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+
+/* Estilo de la parte superior de la aplicación */
+header {
+    background: var(--principal); /* Color principal */
+    color: white;                 /* Texto blanco */
+    padding: 1.5rem;              /* Espacio interno */
+    text-align: center;           /* Centra el contenido */
+}
+
+
+/* Título principal del encabezado */
+header h1 {
+    margin: 0 0 .4rem;
+}
+
+
+/* Texto secundario del encabezado */
+header p {
+    margin: 0;
+}
+
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
+
+/* Limita el ancho del contenido para que no ocupe toda la pantalla */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+
+/* Estilo general de los enlaces */
+a {
+    color: var(--principal);
+}
+
+
+/* =========================================================
+   TARJETAS DEL MENÚ PRINCIPAL
+   ========================================================= */
+
+/* Contenedor donde aparecen las tarjetas de:
+   Equipos, Usuarios y Software.
+*/
+.tarjetas {
+    display: flex;      /* Coloca las tarjetas una al lado de otra */
+    flex-wrap: wrap;    /* Permite que bajen de línea si no caben */
+    gap: 1rem;          /* Espacio entre tarjetas */
+}
+
+
+/* PERSONALIZACIÓN:
+   El estudiante puede modificar el fondo, borde,
+   sombra o tamaño de las tarjetas.
+*/
+.tarjeta {
+    flex: 1 1 220px;
+    background: white;
+    border-radius: 10px;
+    padding: 1.3rem;
+    text-decoration: none;
+    box-shadow: 0 2px 8px #0002;
+}
+
+
+/* Efecto cuando el usuario pasa el mouse sobre una tarjeta */
+.tarjeta:hover {
+    outline: 2px solid var(--acento);
+}
+
+
+/* =========================================================
+   CAJAS DE CONTENIDO
+   ========================================================= */
+
+/* Se utiliza para agrupar formularios o secciones */
+.caja {
+    background: white;
+    border-radius: 10px;
+    padding: 1.3rem;
+    margin: 1rem 0;
+    box-shadow: 0 2px 8px #0001;
+}
+
+
+/* =========================================================
+   FORMULARIOS
+   ========================================================= */
+
+/* Estilo de los títulos de cada campo */
+label {
+    display: block;
+    font-weight: bold;
+    margin: .8rem 0 .3rem;
+}
+
+
+/* Estilo de los campos de texto y listas desplegables */
+input,
+select {
+    width: 100%;
+    padding: .65rem;
+    border: 1px solid #aab8c4;
+    border-radius: 5px;
+    font: inherit;
+}
+
+
+/* PERSONALIZACIÓN:
+   El estudiante puede cambiar el color,
+   tamaño o forma de los botones.
+*/
+button {
+    background: var(--acento);
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: .7rem 1.2rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* Cambia el color del botón al pasar el mouse */
+button:hover {
+    background: #105f50;
+}
+
+
+/* =========================================================
+   TABLAS
+   ========================================================= */
+
+/* Permite desplazarse horizontalmente si la tabla es muy ancha */
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+
+/* Estilo general de las tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+
+/* Estilo de las celdas */
+th,
+td {
+    border: 1px solid #d5dfe6;
+    padding: .7rem;
+    text-align: left;
+}
+
+
+/* Estilo de los títulos de las columnas */
+th {
+    background: #e5edf4;
+}
+
+
+/* =========================================================
+   MENSAJES DEL SISTEMA
+   ========================================================= */
+
+/* Mensaje informativo o de operación exitosa */
+.aviso {
+    padding: .8rem;
+    border-radius: 5px;
+    background: #d8f2e9;
+}
+
+
+/* Mensaje utilizado cuando ocurre un error */
+.error {
+    background: #ffe1df;
+}
